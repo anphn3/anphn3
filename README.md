@@ -5,16 +5,16 @@
     <img alt="Phan Ba An — AI Engineer" src="./assets/banner-light.svg" width="100%" />
   </picture>
 
-  <br /><br />
+  <br />
 
   <a href="https://www.linkedin.com/in/an-phan-ba-447b24248/">
-    <img src="https://img.shields.io/badge/LinkedIn-Phan%20Ba%20An-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Phan%20Ba%20An-0A66C2?style=flat-square" alt="LinkedIn" />
   </a>
   <a href="mailto:anp29239@gmail.com">
-    <img src="https://img.shields.io/badge/Email-anp29239%40gmail.com-0D7A8A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-anp29239%40gmail.com-0D7A8A?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Location-Vietnam-1A2E4A?style=for-the-badge" alt="Vietnam" />
-  <img src="https://img.shields.io/badge/Open%20to-AI%20Engineer%20Roles-16A34A?style=for-the-badge" alt="Open to AI Engineer Roles" />
+  <img src="https://img.shields.io/badge/Location-Vietnam-1A2E4A?style=flat-square" alt="Vietnam" />
+  <img src="https://img.shields.io/badge/Open%20to-AI%20Engineer%20Roles-15803D?style=flat-square" alt="Open to AI Engineer Roles" />
 </div>
 
 ---
