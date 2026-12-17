@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
-    <img alt="Phan Ba An — AI Engineer" src="./assets/banner-light.svg" width="100%" />
+    <img alt="Phan Ba An — AI Engineer & Forward Deployed Engineer" src="./assets/banner-light.svg" width="100%" />
   </picture>
 
   <br />
@@ -14,19 +14,19 @@
     <img src="https://img.shields.io/badge/Email-anp29239%40gmail.com-0D7A8A?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <img src="https://img.shields.io/badge/Location-Vietnam-1A2E4A?style=flat-square" alt="Vietnam" />
-  <img src="https://img.shields.io/badge/Open%20to-AI%20Engineer%20Roles-15803D?style=flat-square" alt="Open to AI Engineer Roles" />
+  <img src="https://img.shields.io/badge/Open%20to-AI%20Engineer%20%26%20FDE%20Roles-15803D?style=flat-square" alt="Open to AI Engineer & FDE Roles" />
 </div>
 
 ---
 
 ### 👋 About Me
 
-Hi! I'm **Phan Ba An** — an **AI Engineer** who loves turning AI ideas into clean, reliable, production-ready systems.
+Hi! I'm **Phan Ba An** — an **AI Engineer** focused on **Forward Deployed Engineering (FDE)** and production LLM systems. I enjoy bridging messy, real-world customer workflows with clean, measurable, production-hardened AI software.
 
-- 🤖 **What I build:** LLM applications, hybrid RAG pipelines, tool-calling AI agents, evaluation harnesses, and Computer Vision models.
+- 🤖 **What I build:** Multi-tenant AI ops & agent platforms, zero-leak RBAC RAG pipelines, deterministic guardrails, statistical evaluation harnesses, and Computer Vision models.
 - 🎓 **Background:** B.Sc. in IT (Artificial Intelligence) from **FPT University**, currently in the **AI20K Build Phase (Cohort 5)** at **VinUniversity**, and previously an **AI Engineer Intern** at **FPT Software**.
-- 🧪 **Engineering mindset:** *Measure before shipping.* I care deeply about deterministic guardrails, trustworthy LLM evaluation, and clean observability.
-- 💬 **Let's connect:** Always glad to chat about AI engineering, LLM evals, or collaborate on interesting projects!
+- 🧪 **Engineering mindset:** *The model proposes; deterministic code disposes.* I care about safe integration with legacy systems, config-driven customer onboarding, trustworthy evals, and clear observability.
+- 💬 **Let's connect:** Always glad to chat about AI engineering, FDE architecture, LLM evals, or collaborate on interesting builds!
 
 ---
 
@@ -35,14 +35,22 @@ Hi! I'm **Phan Ba An** — an **AI Engineer** who loves turning AI ideas into cl
 #### [**OpsPilot (`opspilot-fde`)**](https://github.com/anphn3/opspilot-fde) — *Multi-Tenant Enterprise AI Ops & Document Agent Platform*
 > *"The model proposes; deterministic code disposes."*
 
-A production-hardened, multi-tenant AI operations platform for document-heavy enterprise workflows (refunds, vendor invoice matching, IT incident triage), paired with a full observability console.
+A production-hardened, multi-tenant enterprise AI operations platform designed for **forward-deployed delivery** — automating document-heavy workflows (refunds, vendor invoice 3-way matching, IT incident triage) against legacy ERP/ITSM systems without forking core code per customer.
 
-- **Zero-Leak Hybrid RAG:** SQL-level RBAC pre-filtering + BM25 & `pgvector` RRF fusion with layout-aware PDF parsing.
-- **Durable HITL & Exactly-Once Execution:** DB-persisted workflow state machine, optimistic locking, transactional idempotency, and distributed entity leases.
-- **Defense-in-Depth Security:** Sandboxed policy rules, per-tenant Fernet PII vault, and indirect prompt-injection detectors.
-- **Ops & Eval Dashboard:** Next.js console with Live Agent Console, HITL Approval Inbox, Trace Waterfall, and Statistical Eval benchmarks.
+- **FDE-Ready Multi-Tenant Productization:** Zero tenant names or conditionals in core code (CI-enforced) — distinct industries (`FinOps`, `IT Support`) onboard purely via Pydantic-validated YAML configs.
+- **Zero-Leak Hybrid RAG:** SQL-level RBAC pre-filtering (`0/681` leaked) + BM25 & `pgvector` RRF fusion with layout-aware PDF parsing.
+- **Safe Legacy-System Execution:** Crash-recoverable HITL state machine, transactional idempotency, distributed entity leases, and per-connector circuit breakers.
+- **Verified Security & Unit Economics:** `15/15` hijacked-model attacks blocked; model routing cuts cost by **71.4%** and p95 latency by **33.4%** on a 100-case eval suite, backed by a full **Next.js Ops & Trace Dashboard**.
 
 <sub>`Python 3.12` · `FastAPI` · `PostgreSQL / pgvector` · `Next.js` · `TypeScript` · `Docker` · `pytest`</sub>
+
+<details>
+<summary>📸 Preview the OpsPilot Ops & Observability Dashboard</summary>
+<br />
+<a href="https://github.com/anphn3/opspilot-fde">
+  <img src="https://raw.githubusercontent.com/anphn3/opspilot-fde/main/docs/assets/01-live-console.png" alt="OpsPilot Live Agent Console" width="100%" />
+</a>
+</details>
 
 ---
 

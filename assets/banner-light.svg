@@ -56,9 +56,9 @@
     <text x="66" y="110" fill="#1A2E4A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="36" font-weight="700" letter-spacing="-0.5">Phan Ba An</text>
 
     <!-- Subtitle -->
-    <text x="66" y="140" fill="#0D7A8A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600">AI Engineer  ·  LLM Systems, RAG &amp; Agents  ·  Computer Vision</text>
+    <text x="66" y="140" fill="#0D7A8A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">AI Engineer  ·  Forward Deployed Engineer (FDE)  ·  LLM Systems</text>
 
     <!-- Friendly tagline -->
-    <text x="66" y="166" fill="#4B6277" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Building reliable, well-evaluated, production-ready AI applications.</text>
+    <text x="66" y="166" fill="#4B6277" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Turning enterprise AI prototypes into reliable, multi-tenant production systems.</text>
   </g>
 </svg>
