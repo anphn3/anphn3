@@ -59,6 +59,6 @@
     <text x="66" y="140" fill="#5EEAD4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600">AI Engineer  ·  Forward Deployed Engineer (FDE)  ·  LLM Systems</text>
 
     <!-- Friendly tagline -->
-    <text x="66" y="166" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Turning enterprise AI prototypes into reliable, multi-tenant production systems.</text>
+    <text x="66" y="166" fill="#94A3B8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Building reliable LLM applications, RAG pipelines, and safe AI agents.</text>
   </g>
 </svg>

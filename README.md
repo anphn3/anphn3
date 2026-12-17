@@ -21,26 +21,26 @@
 
 ### 👋 About Me
 
-Hi! I'm **Phan Ba An** — an **AI Engineer** focused on **Forward Deployed Engineering (FDE)** and production LLM systems. I enjoy bridging messy, real-world customer workflows with clean, measurable, production-hardened AI software.
+Hi! I'm **Phan Ba An** — an **AI Engineer** interested in **Forward Deployed Engineering (FDE)** and practical LLM systems. I enjoy working at the intersection of real operational workflows, safe agent control planes, and measurable evaluation.
 
-- 🤖 **What I build:** Multi-tenant AI ops & agent platforms, zero-leak RBAC RAG pipelines, deterministic guardrails, statistical evaluation harnesses, and Computer Vision models.
+- 🤖 **What I build:** LLM applications, RAG pipelines, deterministic agent control planes, evaluation harnesses, and Computer Vision models.
 - 🎓 **Background:** B.Sc. in IT (Artificial Intelligence) from **FPT University**, currently in the **AI20K Build Phase (Cohort 5)** at **VinUniversity**, and previously an **AI Engineer Intern** at **FPT Software**.
-- 🧪 **Engineering mindset:** *The model proposes; deterministic code disposes.* I care about safe integration with legacy systems, config-driven customer onboarding, trustworthy evals, and clear observability.
+- 🧪 **Engineering mindset:** *The model proposes; deterministic code disposes.* I care about explicit permission boundaries, safe tool execution against external systems, config-driven multi-tenancy, and honest evaluation.
 - 💬 **Let's connect:** Always glad to chat about AI engineering, FDE architecture, LLM evals, or collaborate on interesting builds!
 
 ---
 
 ### 🚀 Featured Project
 
-#### [**OpsPilot (`opspilot-fde`)**](https://github.com/anphn3/opspilot-fde) — *Multi-Tenant Enterprise AI Ops & Document Agent Platform*
+#### [**OpsPilot (`opspilot-fde`)**](https://github.com/anphn3/opspilot-fde) — *Reference Implementation for Safe, Multi-Tenant Enterprise AI Agents*
 > *"The model proposes; deterministic code disposes."*
 
-A production-hardened, multi-tenant enterprise AI operations platform designed for **forward-deployed delivery** — automating document-heavy workflows (refunds, vendor invoice 3-way matching, IT incident triage) against legacy ERP/ITSM systems without forking core code per customer.
+An architecture reference implementation exploring how to integrate document-heavy operational workflows (customer refunds, vendor invoice matching, IT incident triage) safely with external ERP/ITSM systems without forking core code per tenant.
 
-- **FDE-Ready Multi-Tenant Productization:** Zero tenant names or conditionals in core code (CI-enforced) — distinct industries (`FinOps`, `IT Support`) onboard purely via Pydantic-validated YAML configs.
-- **Zero-Leak Hybrid RAG:** SQL-level RBAC pre-filtering (`0/681` leaked) + BM25 & `pgvector` RRF fusion with layout-aware PDF parsing.
-- **Safe Legacy-System Execution:** Crash-recoverable HITL state machine, transactional idempotency, distributed entity leases, and per-connector circuit breakers.
-- **Verified Security & Unit Economics:** `15/15` hijacked-model attacks blocked; model routing cuts cost by **71.4%** and p95 latency by **33.4%** on a 100-case eval suite, backed by a full **Next.js Ops & Trace Dashboard**.
+- **Config-Driven Multi-Tenancy (FDE Pattern):** Zero tenant conditionals in core code (CI-enforced) — distinct workflows (`FinOps`, `IT Support`) run from Pydantic-validated YAML configs with strict startup config checks.
+- **SQL-Level RBAC Retrieval:** Pre-filters chunks by `tenant_id`, department, and clearance rank directly in SQL before context assembly, paired with layout-aware PDF parsing.
+- **Safe Action Control Plane:** DB-checkpointed HITL approval state machine, transactional idempotency keys, sorted-order entity leases (re-verifying evidence under lease before writes), and per-connector circuit breakers.
+- **Defense-in-Depth & Ops Console:** Sandboxed AST policy engine, reversible PII vault, Unicode injection detectors, deterministic control-plane test & eval harness (`MockLLM`), and a Next.js Console / HITL Inbox / Trace UI.
 
 <sub>`Python 3.12` · `FastAPI` · `PostgreSQL / pgvector` · `Next.js` · `TypeScript` · `Docker` · `pytest`</sub>
 
